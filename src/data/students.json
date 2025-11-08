@@ -1,0 +1,6 @@
+[
+  { "admNo": "101", "name": "Amit Sharma", "class": "10", "section": "A", "roll": "12" },
+  { "admNo": "102", "name": "Priya Verma", "class": "10", "section": "B", "roll": "18" },
+  { "admNo": "103", "name": "Rahul Singh", "class": "9", "section": "A", "roll": "7" },
+  { "admNo": "104", "name": "Sara Ali", "class": "9", "section": "C", "roll": "14" }
+]
