@@ -1,10 +1,10 @@
-// src/components/DraggableText.jsx
+
 import React from "react";
 import { Rnd } from "react-rnd";
 
 export default function DraggableText({ text, x, y, fontSize, color, onUpdate, onSelect }) {
   const handleTextChange = (e) => {
-    onUpdate({ text: e.target.innerText }); // ✅ Update the text live
+    onUpdate({ text: e.target.innerText }); 
   };
 
   return (
@@ -24,22 +24,22 @@ export default function DraggableText({ text, x, y, fontSize, color, onUpdate, o
       bounds="parent"
       onClick={(e) => {
         e.stopPropagation();
-        onSelect(); // ✅ Ensures the element gets selected in the Style panel
+        onSelect(); 
       }}
       style={{ cursor: "move", display: "inline-block" }}
     >
       <div
-        contentEditable={true}                    // ✅ Makes text editable on click
+        contentEditable={true}                   
         suppressContentEditableWarning={true}
-        onInput={handleTextChange}                // ✅ Live updates value
+        onInput={handleTextChange}                
         style={{
           fontSize,
           color,
           fontWeight: 600,
           whiteSpace: "pre-wrap",
           wordBreak: "break-word",
-          outline: "none",                        // Looks clean while editing
-          cursor: "text"                           // Shows text cursor instead of move when editing
+          outline: "none",                        
+          cursor: "text"                           
         }}
       >
         {text}

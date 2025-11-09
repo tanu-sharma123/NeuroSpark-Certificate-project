@@ -1,4 +1,4 @@
-// src/pages/DesignPage.jsx
+
 import React, { useEffect, useRef, useState, useMemo } from "react";
 import DraggableText from "../components/DraggableText";
 import DraggableImage from "../components/DraggableImage";
@@ -266,7 +266,6 @@ export default function DesignPage({ theme, onBack }) {
   );
 }
 
-/* UI Helpers */
 const btn = { padding: "8px 14px", background: "#fff", borderRadius: 5 };
 const fullBtn = { width: "100%", marginTop: 10, padding: "8px" };
 const panel = { width: 220, border: "1px solid #ddd", padding: 10 };
@@ -280,8 +279,6 @@ const canvas = bg => ({
   position: "relative",
   overflow: "hidden"
 });
-
-/* Drawer Component */
 const CertificateDrawer = ({ customText, setCustomText, apply, close }) => (
   <div style={{
     position: "fixed", right: 24, top: 80, width: 320,

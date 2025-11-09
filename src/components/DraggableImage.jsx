@@ -1,4 +1,4 @@
-// src/components/DraggableImage.jsx
+
 import React from "react";
 import { Rnd } from "react-rnd";
 
@@ -29,7 +29,7 @@ export default function DraggableImage({ src, x, y, width, height, onUpdate, onS
         position: "relative"
       }}
     >
-      {/* ✅ Delete Button */}
+      
       {isSelected && (
         <button
           onClick={onDelete}

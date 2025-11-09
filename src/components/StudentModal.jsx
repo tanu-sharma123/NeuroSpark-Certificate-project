@@ -63,7 +63,7 @@ export default function StudentModal({ onClose, onSelect }) {
 
         <button
           style={{ marginTop: "12px", padding: "6px 14px" }}
-          onClick={() => onSelect(selected)} // now returns full student objects
+          onClick={() => onSelect(selected)} 
         >
           Select ({selected.length})
         </button>

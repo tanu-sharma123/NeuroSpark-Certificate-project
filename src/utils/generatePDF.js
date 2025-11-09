@@ -1,8 +1,7 @@
-// src/utils/generatePDF.js
+
 import html2canvas from "html2canvas";
 import jsPDF from "jspdf";
 
-// If returnBlob = true, returns Blob; otherwise saves PDF directly
 export async function generatePDF(element, fileName, returnBlob = false) {
   const canvas = await html2canvas(element, { scale: 3 });
   const imgData = canvas.toDataURL("image/png");
