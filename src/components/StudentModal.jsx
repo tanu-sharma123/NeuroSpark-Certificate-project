@@ -14,9 +14,9 @@ export default function StudentModal({ onClose, onSelect }) {
      s.admNo.includes(search))
   );
 
-  const toggleSelect = (admNo) => {
+  const toggleSelect = (student) => {
     setSelected(prev =>
-      prev.includes(admNo) ? prev.filter(id => id !== admNo) : [...prev, admNo]
+      prev.includes(student) ? prev.filter(s => s !== student) : [...prev, student]
     );
   };
 
@@ -53,8 +53,8 @@ export default function StudentModal({ onClose, onSelect }) {
             <div key={s.admNo}>
               <input
                 type="checkbox"
-                checked={selected.includes(s.admNo)}
-                onChange={() => toggleSelect(s.admNo)}
+                checked={selected.includes(s)}
+                onChange={() => toggleSelect(s)}
               />
               {s.admNo} — {s.name} (Class {s.class}-{s.section})
             </div>
@@ -63,7 +63,7 @@ export default function StudentModal({ onClose, onSelect }) {
 
         <button
           style={{ marginTop: "12px", padding: "6px 14px" }}
-          onClick={() => onSelect(selected)}
+          onClick={() => onSelect(selected)} // now returns full student objects
         >
           Select ({selected.length})
         </button>
